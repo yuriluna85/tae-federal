@@ -1,5 +1,28 @@
 [
   {
+    "id": "ifpe-instituto-federal-de-educa-o-ci-ncia-e-tecnologia-de-pernambuco-df",
+    "instituicao": "IFPE - Instituto Federal de Educação, Ciência e Tecnologia de Pernambuco",
+    "sigla": "IFPE",
+    "regiao": "Nacional",
+    "uf": "DF",
+    "titulo": "Processo Seletivo / Concurso IFPE - Instituto Federal de Educação, Ciência e Tecnologia de Pernambuco",
+    "cargos": "IFPE - Instituto Federal de Educação, Ciência e Tecnologia de Pernambuco 10 vagas até R$ 1.100,00 Tutor Superior 15/12/2026",
+    "niveis": [
+      "E"
+    ],
+    "vagas": 10,
+    "vagas_descricao": "10 vagas",
+    "remuneracao_inicial": "R$ 1.100,00",
+    "status": "Inscrições Abertas",
+    "banca": "Comissão Organizadora / Banca Oficial",
+    "prazo_inscricao": "Consulte o cronograma no edital",
+    "taxa_inscricao": "Conforme o edital oficial",
+    "link_edital": "https://www.pciconcursos.com.br/noticias/ifpe-pe-abre-selecao-com-10-vagas-e-reserva-para-tutores-da-uab",
+    "link_banca": "https://www.pciconcursos.com.br/noticias/ifpe-pe-abre-selecao-com-10-vagas-e-reserva-para-tutores-da-uab",
+    "fonte_coleta": "PCI Concursos Nacional / IFES",
+    "data_coleta": "2026-12-12 01:21:19"
+  },
+  {
     "id": "ifsp-instituto-federal-de-educa-o-ci-ncia-e-tecnologia-de-s-o-paulo-sp",
     "instituicao": "IFSP - Instituto Federal de Educação, Ciência e Tecnologia de São Paulo",
     "sigla": "IFSP",
@@ -20,7 +43,7 @@
     "link_edital": "https://www.pciconcursos.com.br/noticias/ifsp-sp-abre-processo-seletivo-para-professor-substituto-com-salarios-de-ate-8340",
     "link_banca": "https://www.pciconcursos.com.br/noticias/ifsp-sp-abre-processo-seletivo-para-professor-substituto-com-salarios-de-ate-8340",
     "fonte_coleta": "PCI Concursos Nacional / IFES",
-    "data_coleta": "2026-12-11 02:20:22"
+    "data_coleta": "2026-12-12 01:21:20"
   },
   {
     "id": "ifsp-instituto-federal-de-educa-o-ci-ncia-e-tecnologia-de-s-o-paulo-sp",
@@ -43,7 +66,7 @@
     "link_edital": "https://www.pciconcursos.com.br/noticias/ifsp-abre-concurso-publico-para-cargos-tecnico-administrativos",
     "link_banca": "https://www.pciconcursos.com.br/noticias/ifsp-abre-concurso-publico-para-cargos-tecnico-administrativos",
     "fonte_coleta": "PCI Concursos Nacional / IFES",
-    "data_coleta": "2026-12-11 02:20:22"
+    "data_coleta": "2026-12-12 01:21:20"
   },
   {
     "id": "ufabc-funda-o-universidade-federal-do-abc-sp",
@@ -66,7 +89,7 @@
     "link_edital": "https://www.pciconcursos.com.br/noticias/ufabc-sp-abre-concurso-publico-para-professores",
     "link_banca": "https://www.pciconcursos.com.br/noticias/ufabc-sp-abre-concurso-publico-para-professores",
     "fonte_coleta": "PCI Concursos Nacional / IFES",
-    "data_coleta": "2026-12-11 02:20:22"
+    "data_coleta": "2026-12-12 01:21:20"
   },
   {
     "id": "ifrj-instituto-federal-de-educa-o-ci-ncia-e-tecnologia-do-rio-de-janeiro-rj",
@@ -89,7 +112,7 @@
     "link_edital": "https://www.pciconcursos.com.br/noticias/ifrj-rj-abre-processo-seletivo-com-98-vagas-para-professor-substituto",
     "link_banca": "https://www.pciconcursos.com.br/noticias/ifrj-rj-abre-processo-seletivo-com-98-vagas-para-professor-substituto",
     "fonte_coleta": "PCI Concursos Nacional / IFES",
-    "data_coleta": "2026-12-11 02:20:22"
+    "data_coleta": "2026-12-12 01:21:20"
   },
   {
     "id": "unirio-universidade-federal-do-estado-do-rio-de-janeiro-rj",
@@ -98,7 +121,7 @@
     "regiao": "Sudeste",
     "uf": "RJ",
     "titulo": "Processo Seletivo / Concurso UNIRIO - Universidade Federal do Estado do Rio de Janeiro",
-    "cargos": "UNIRIO - Universidade Federal do Estado do Rio de Janeiro RJ 1 vaga até R$ 8.340,33 Professor substituto Superior 11/12/2026 a 04/01/2027",
+    "cargos": "UNIRIO - Universidade Federal do Estado do Rio de Janeiro RJ 1 vaga até R$ 8.340,33 Professor substituto Superior 04/01/2027",
     "niveis": [
       "E"
     ],
@@ -112,7 +135,7 @@
     "link_edital": "https://www.pciconcursos.com.br/noticias/unirio-rj-abre-selecao-para-professor-substituto-com-salario-de-8340",
     "link_banca": "https://www.pciconcursos.com.br/noticias/unirio-rj-abre-selecao-para-professor-substituto-com-salario-de-8340",
     "fonte_coleta": "PCI Concursos Nacional / IFES",
-    "data_coleta": "2026-12-11 02:20:22"
+    "data_coleta": "2026-12-12 01:21:20"
   },
   {
     "id": "if-sudeste-mg-instituto-federal-de-educa-o-ci-ncia-e-tecnologia-do-sudeste-de-minas-gerais-mg",
@@ -135,7 +158,7 @@
     "link_edital": "https://www.pciconcursos.com.br/noticias/if-sudeste-mg-mg-abre-concurso-publico-com-28-vagas-para-tecnicos-e-analistas",
     "link_banca": "https://www.pciconcursos.com.br/noticias/if-sudeste-mg-mg-abre-concurso-publico-com-28-vagas-para-tecnicos-e-analistas",
     "fonte_coleta": "PCI Concursos Nacional / IFES",
-    "data_coleta": "2026-12-11 02:20:22"
+    "data_coleta": "2026-12-12 01:21:20"
   },
   {
     "id": "ifmg-instituto-federal-de-educa-o-ci-ncia-e-tecnologia-de-minas-gerais-mg",
@@ -158,7 +181,7 @@
     "link_edital": "https://www.pciconcursos.com.br/noticias/ifmg-abre-processo-seletivo-para-professor-visitante-de-educacao-fisica-em-ouro-branco",
     "link_banca": "https://www.pciconcursos.com.br/noticias/ifmg-abre-processo-seletivo-para-professor-visitante-de-educacao-fisica-em-ouro-branco",
     "fonte_coleta": "PCI Concursos Nacional / IFES",
-    "data_coleta": "2026-12-11 02:20:22"
+    "data_coleta": "2026-12-12 01:21:20"
   },
   {
     "id": "ifmg-instituto-federal-de-educa-o-ci-ncia-e-tecnologia-de-minas-gerais-mg",
@@ -181,7 +204,7 @@
     "link_edital": "https://www.pciconcursos.com.br/noticias/ifmg-abre-processo-seletivo-para-professores-substitutos-no-campus-bambui",
     "link_banca": "https://www.pciconcursos.com.br/noticias/ifmg-abre-processo-seletivo-para-professores-substitutos-no-campus-bambui",
     "fonte_coleta": "PCI Concursos Nacional / IFES",
-    "data_coleta": "2026-12-11 02:20:22"
+    "data_coleta": "2026-12-12 01:21:20"
   },
   {
     "id": "ifmg-instituto-federal-de-educa-o-ci-ncia-e-tecnologia-de-minas-gerais-mg",
@@ -204,7 +227,7 @@
     "link_edital": "https://www.pciconcursos.com.br/noticias/ifmg-mg-abre-vagas-para-professor-visitante-em-computacao-e-fisica",
     "link_banca": "https://www.pciconcursos.com.br/noticias/ifmg-mg-abre-vagas-para-professor-visitante-em-computacao-e-fisica",
     "fonte_coleta": "PCI Concursos Nacional / IFES",
-    "data_coleta": "2026-12-11 02:20:22"
+    "data_coleta": "2026-12-12 01:21:20"
   },
   {
     "id": "ifmg-instituto-federal-de-educa-o-ci-ncia-e-tecnologia-de-minas-gerais-mg",
@@ -227,7 +250,7 @@
     "link_edital": "https://www.pciconcursos.com.br/noticias/ifmg-mg-abre-processo-seletivo-para-professor-visitante-com-remuneracao-de-ate-8340",
     "link_banca": "https://www.pciconcursos.com.br/noticias/ifmg-mg-abre-processo-seletivo-para-professor-visitante-com-remuneracao-de-ate-8340",
     "fonte_coleta": "PCI Concursos Nacional / IFES",
-    "data_coleta": "2026-12-11 02:20:22"
+    "data_coleta": "2026-12-12 01:21:20"
   },
   {
     "id": "ifmg-instituto-federal-de-educa-o-ci-ncia-e-tecnologia-de-minas-gerais-mg",
@@ -250,7 +273,7 @@
     "link_edital": "https://www.pciconcursos.com.br/noticias/ifmg-mg-abre-selecao-para-professor-visitante-na-area-de-artes-com-remuneracao-de-ate-8340",
     "link_banca": "https://www.pciconcursos.com.br/noticias/ifmg-mg-abre-selecao-para-professor-visitante-na-area-de-artes-com-remuneracao-de-ate-8340",
     "fonte_coleta": "PCI Concursos Nacional / IFES",
-    "data_coleta": "2026-12-11 02:20:22"
+    "data_coleta": "2026-12-12 01:21:20"
   },
   {
     "id": "ifmg-instituto-federal-de-educa-o-ci-ncia-e-tecnologia-de-minas-gerais-mg",
@@ -273,7 +296,7 @@
     "link_edital": "https://www.pciconcursos.com.br/noticias/ifmg-mg-abre-selecao-para-professor-substituto-com-salario-de-ate-12536",
     "link_banca": "https://www.pciconcursos.com.br/noticias/ifmg-mg-abre-selecao-para-professor-substituto-com-salario-de-ate-12536",
     "fonte_coleta": "PCI Concursos Nacional / IFES",
-    "data_coleta": "2026-12-11 02:20:22"
+    "data_coleta": "2026-12-12 01:21:20"
   },
   {
     "id": "iftm-instituto-federal-de-educa-o-ci-ncia-e-tecnologia-do-tri-ngulo-mineiro-mg",
@@ -296,7 +319,7 @@
     "link_edital": "https://www.pciconcursos.com.br/noticias/iftm-mg-abre-processo-seletivo-para-professores-substitutos-em-patrocinio",
     "link_banca": "https://www.pciconcursos.com.br/noticias/iftm-mg-abre-processo-seletivo-para-professores-substitutos-em-patrocinio",
     "fonte_coleta": "PCI Concursos Nacional / IFES",
-    "data_coleta": "2026-12-11 02:20:22"
+    "data_coleta": "2026-12-12 01:21:20"
   },
   {
     "id": "ufjf-universidade-federal-de-juiz-de-fora-mg",
@@ -319,7 +342,7 @@
     "link_edital": "https://www.pciconcursos.com.br/noticias/ufjf-mg-abre-processo-seletivo-para-professor-substituto-na-area-de-ensino-de-biologia",
     "link_banca": "https://www.pciconcursos.com.br/noticias/ufjf-mg-abre-processo-seletivo-para-professor-substituto-na-area-de-ensino-de-biologia",
     "fonte_coleta": "PCI Concursos Nacional / IFES",
-    "data_coleta": "2026-12-11 02:20:22"
+    "data_coleta": "2026-12-12 01:21:20"
   },
   {
     "id": "ufla-universidade-federal-de-lavras-mg",
@@ -342,7 +365,7 @@
     "link_edital": "https://www.pciconcursos.com.br/noticias/ufla-mg-abre-concurso-publico-com-16-vagas-para-professores-com-salarios-de-ate-13753",
     "link_banca": "https://www.pciconcursos.com.br/noticias/ufla-mg-abre-concurso-publico-com-16-vagas-para-professores-com-salarios-de-ate-13753",
     "fonte_coleta": "PCI Concursos Nacional / IFES",
-    "data_coleta": "2026-12-11 02:20:22"
+    "data_coleta": "2026-12-12 01:21:20"
   },
   {
     "id": "ufmg-universidade-federal-de-minas-gerais-mg",
@@ -365,7 +388,7 @@
     "link_edital": "https://www.pciconcursos.com.br/noticias/ufmg-abre-concurso-para-docente-na-area-de-nutricao-em-esporte-e-exercicio-fisico",
     "link_banca": "https://www.pciconcursos.com.br/noticias/ufmg-abre-concurso-para-docente-na-area-de-nutricao-em-esporte-e-exercicio-fisico",
     "fonte_coleta": "PCI Concursos Nacional / IFES",
-    "data_coleta": "2026-12-11 02:20:22"
+    "data_coleta": "2026-12-12 01:21:20"
   },
   {
     "id": "ufmg-universidade-federal-de-minas-gerais-mg",
@@ -388,7 +411,7 @@
     "link_edital": "https://www.pciconcursos.com.br/noticias/ufmg-mg-abre-concurso-publico-para-professor-assistente-em-genomica-animal",
     "link_banca": "https://www.pciconcursos.com.br/noticias/ufmg-mg-abre-concurso-publico-para-professor-assistente-em-genomica-animal",
     "fonte_coleta": "PCI Concursos Nacional / IFES",
-    "data_coleta": "2026-12-11 02:20:22"
+    "data_coleta": "2026-12-12 01:21:20"
   },
   {
     "id": "ufop-universidade-federal-de-ouro-preto-mg",
@@ -411,7 +434,7 @@
     "link_edital": "https://www.pciconcursos.com.br/noticias/ufop-mg-abre-processo-seletivo-para-professor-substituto-de-engenharia-de-producao",
     "link_banca": "https://www.pciconcursos.com.br/noticias/ufop-mg-abre-processo-seletivo-para-professor-substituto-de-engenharia-de-producao",
     "fonte_coleta": "PCI Concursos Nacional / IFES",
-    "data_coleta": "2026-12-11 02:20:22"
+    "data_coleta": "2026-12-12 01:21:20"
   },
   {
     "id": "ufop-universidade-federal-de-ouro-preto-mg",
@@ -434,7 +457,7 @@
     "link_edital": "https://www.pciconcursos.com.br/noticias/ufop-mg-abre-processo-seletivo-para-docente-na-area-de-quimica-com-ganhos-superiores-a-7-mil",
     "link_banca": "https://www.pciconcursos.com.br/noticias/ufop-mg-abre-processo-seletivo-para-docente-na-area-de-quimica-com-ganhos-superiores-a-7-mil",
     "fonte_coleta": "PCI Concursos Nacional / IFES",
-    "data_coleta": "2026-12-11 02:20:22"
+    "data_coleta": "2026-12-12 01:21:20"
   },
   {
     "id": "ufop-universidade-federal-de-ouro-preto-mg",
@@ -457,99 +480,7 @@
     "link_edital": "https://www.pciconcursos.com.br/noticias/ufop-mg-abre-processo-seletivo-para-professor-substituto-de-quimica",
     "link_banca": "https://www.pciconcursos.com.br/noticias/ufop-mg-abre-processo-seletivo-para-professor-substituto-de-quimica",
     "fonte_coleta": "PCI Concursos Nacional / IFES",
-    "data_coleta": "2026-12-11 02:20:22"
-  },
-  {
-    "id": "ufop-universidade-federal-de-ouro-preto-mg",
-    "instituicao": "UFOP - Universidade Federal de Ouro Preto",
-    "sigla": "UFOP",
-    "regiao": "Sudeste",
-    "uf": "MG",
-    "titulo": "Processo Seletivo / Concurso UFOP - Universidade Federal de Ouro Preto",
-    "cargos": "UFOP - Universidade Federal de Ouro Preto MG 1 vaga até R$ 8.340,33 Professor Substituto Superior 10/12/2026",
-    "niveis": [
-      "E"
-    ],
-    "vagas": 1,
-    "vagas_descricao": "1 vaga",
-    "remuneracao_inicial": "R$ 8.340,33",
-    "status": "Inscrições Abertas",
-    "banca": "Comissão Organizadora / Banca Oficial",
-    "prazo_inscricao": "Consulte o cronograma no edital",
-    "taxa_inscricao": "Conforme o edital oficial",
-    "link_edital": "https://www.pciconcursos.com.br/noticias/ufop-mg-abre-selecao-para-professor-substituto-com-salario-de-ate-8340",
-    "link_banca": "https://www.pciconcursos.com.br/noticias/ufop-mg-abre-selecao-para-professor-substituto-com-salario-de-ate-8340",
-    "fonte_coleta": "PCI Concursos Nacional / IFES",
-    "data_coleta": "2026-12-11 02:20:22"
-  },
-  {
-    "id": "ufv-universidade-federal-de-vi-osa-mg",
-    "instituicao": "UFV - Universidade Federal de Viçosa",
-    "sigla": "UFV",
-    "regiao": "Sudeste",
-    "uf": "MG",
-    "titulo": "Processo Seletivo / Concurso UFV - Universidade Federal de Viçosa",
-    "cargos": "UFV - Universidade Federal de Viçosa MG 1 vaga até R$ 13.753,96 Professor do Magistério Superior Superior 10/12/2026",
-    "niveis": [
-      "E"
-    ],
-    "vagas": 1,
-    "vagas_descricao": "1 vaga",
-    "remuneracao_inicial": "R$ 13.753,96",
-    "status": "Inscrições Abertas",
-    "banca": "Comissão Organizadora / Banca Oficial",
-    "prazo_inscricao": "Consulte o cronograma no edital",
-    "taxa_inscricao": "Conforme o edital oficial",
-    "link_edital": "https://www.pciconcursos.com.br/noticias/ufv-mg-abre-concurso-publico-para-professor-de-ensino-de-geografia",
-    "link_banca": "https://www.pciconcursos.com.br/noticias/ufv-mg-abre-concurso-publico-para-professor-de-ensino-de-geografia",
-    "fonte_coleta": "PCI Concursos Nacional / IFES",
-    "data_coleta": "2026-12-11 02:20:22"
-  },
-  {
-    "id": "unifei-universidade-federal-de-itajub-mg",
-    "instituicao": "UNIFEI - Universidade Federal de Itajubá",
-    "sigla": "UNIFEI",
-    "regiao": "Sudeste",
-    "uf": "MG",
-    "titulo": "Processo Seletivo / Concurso UNIFEI - Universidade Federal de Itajubá",
-    "cargos": "UNIFEI - Universidade Federal de Itajubá MG 3 vagas até R$ 8.340,33 Professor substituto Superior Prorrogado até 10/12/2026",
-    "niveis": [
-      "E"
-    ],
-    "vagas": 3,
-    "vagas_descricao": "3 vagas",
-    "remuneracao_inicial": "R$ 8.340,33",
-    "status": "Inscrições Abertas",
-    "banca": "Comissão Organizadora / Banca Oficial",
-    "prazo_inscricao": "Consulte o cronograma no edital",
-    "taxa_inscricao": "Conforme o edital oficial",
-    "link_edital": "https://www.pciconcursos.com.br/noticias/unifei-mg-abre-processo-seletivo-para-professores-com-salarios-de-ate-8340",
-    "link_banca": "https://www.pciconcursos.com.br/noticias/unifei-mg-abre-processo-seletivo-para-professores-com-salarios-de-ate-8340",
-    "fonte_coleta": "PCI Concursos Nacional / IFES",
-    "data_coleta": "2026-12-11 02:20:22"
-  },
-  {
-    "id": "ifes-instituto-federal-do-esp-rito-santo-es",
-    "instituicao": "Ifes - Instituto Federal do Espírito Santo",
-    "sigla": "Ifes",
-    "regiao": "Sudeste",
-    "uf": "ES",
-    "titulo": "Processo Seletivo / Concurso Ifes - Instituto Federal do Espírito Santo",
-    "cargos": "Ifes - Instituto Federal do Espírito Santo ES 1 vaga até R$ 8.340,33 Professor substituto Superior 10/12/2026",
-    "niveis": [
-      "E"
-    ],
-    "vagas": 1,
-    "vagas_descricao": "1 vaga",
-    "remuneracao_inicial": "R$ 8.340,33",
-    "status": "Inscrições Abertas",
-    "banca": "Comissão Organizadora / Banca Oficial",
-    "prazo_inscricao": "Consulte o cronograma no edital",
-    "taxa_inscricao": "Conforme o edital oficial",
-    "link_edital": "https://www.pciconcursos.com.br/noticias/ifes-es-abre-selecao-para-professor-substituto-de-letras-em-linhares",
-    "link_banca": "https://www.pciconcursos.com.br/noticias/ifes-es-abre-selecao-para-professor-substituto-de-letras-em-linhares",
-    "fonte_coleta": "PCI Concursos Nacional / IFES",
-    "data_coleta": "2026-12-11 02:20:22"
+    "data_coleta": "2026-12-12 01:21:20"
   },
   {
     "id": "ufes-universidade-federal-do-esp-rito-santo-es",
@@ -572,7 +503,30 @@
     "link_edital": "https://www.pciconcursos.com.br/noticias/ufes-es-abre-processo-seletivo-para-23-vagas-de-professor-substituto",
     "link_banca": "https://www.pciconcursos.com.br/noticias/ufes-es-abre-processo-seletivo-para-23-vagas-de-professor-substituto",
     "fonte_coleta": "PCI Concursos Nacional / IFES",
-    "data_coleta": "2026-12-11 02:20:22"
+    "data_coleta": "2026-12-12 01:21:20"
+  },
+  {
+    "id": "ufal-universidade-federal-de-alagoas-al",
+    "instituicao": "Ufal - Universidade Federal de Alagoas",
+    "sigla": "Ufal",
+    "regiao": "Nordeste",
+    "uf": "AL",
+    "titulo": "Processo Seletivo / Concurso Ufal - Universidade Federal de Alagoas",
+    "cargos": "Ufal - Universidade Federal de Alagoas AL 20 vagas até R$ 700,00 Instrutor Superior 13/12/2026",
+    "niveis": [
+      "E"
+    ],
+    "vagas": 20,
+    "vagas_descricao": "20 vagas",
+    "remuneracao_inicial": "R$ 700,00",
+    "status": "Inscrições Abertas",
+    "banca": "Comissão Organizadora / Banca Oficial",
+    "prazo_inscricao": "Consulte o cronograma no edital",
+    "taxa_inscricao": "Conforme o edital oficial",
+    "link_edital": "https://www.pciconcursos.com.br/noticias/ufal-al-abre-selecao-para-bolsistas-com-20-vagas-e-cadastro-reserva-no-ctec-paespe",
+    "link_banca": "https://www.pciconcursos.com.br/noticias/ufal-al-abre-selecao-para-bolsistas-com-20-vagas-e-cadastro-reserva-no-ctec-paespe",
+    "fonte_coleta": "PCI Concursos Nacional / IFES",
+    "data_coleta": "2026-12-12 01:21:20"
   },
   {
     "id": "if-baiano-instituto-federal-de-educa-o-ci-ncia-e-tecnologia-baiano-ba",
@@ -595,7 +549,7 @@
     "link_edital": "https://www.pciconcursos.com.br/noticias/if-baiano-ba-abre-selecao-para-bolsistas-em-curso-de-apoio-escolar-e-educacao-inclusiva",
     "link_banca": "https://www.pciconcursos.com.br/noticias/if-baiano-ba-abre-selecao-para-bolsistas-em-curso-de-apoio-escolar-e-educacao-inclusiva",
     "fonte_coleta": "PCI Concursos Nacional / IFES",
-    "data_coleta": "2026-12-11 02:20:22"
+    "data_coleta": "2026-12-12 01:21:20"
   },
   {
     "id": "if-baiano-instituto-federal-de-educa-o-ci-ncia-e-tecnologia-baiano-ba",
@@ -618,7 +572,7 @@
     "link_edital": "https://www.pciconcursos.com.br/noticias/if-baiano-ba-abre-selecao-para-professores-substitutos-no-campus-valenca",
     "link_banca": "https://www.pciconcursos.com.br/noticias/if-baiano-ba-abre-selecao-para-professores-substitutos-no-campus-valenca",
     "fonte_coleta": "PCI Concursos Nacional / IFES",
-    "data_coleta": "2026-12-11 02:20:22"
+    "data_coleta": "2026-12-12 01:21:20"
   },
   {
     "id": "ufca-universidade-federal-do-cariri-ce",
@@ -641,30 +595,7 @@
     "link_edital": "https://www.pciconcursos.com.br/noticias/ufca-ce-abre-concurso-para-professor-do-magisterio-superior-com-10-vagas-e-cadastro-reserva",
     "link_banca": "https://www.pciconcursos.com.br/noticias/ufca-ce-abre-concurso-para-professor-do-magisterio-superior-com-10-vagas-e-cadastro-reserva",
     "fonte_coleta": "PCI Concursos Nacional / IFES",
-    "data_coleta": "2026-12-11 02:20:22"
-  },
-  {
-    "id": "ifma-instituto-federal-de-educa-o-ci-ncia-e-tecnologia-do-maranh-o-ma",
-    "instituicao": "IFMA - Instituto Federal de Educação, Ciência e Tecnologia do Maranhão",
-    "sigla": "IFMA",
-    "regiao": "Nordeste",
-    "uf": "MA",
-    "titulo": "Processo Seletivo / Concurso IFMA - Instituto Federal de Educação, Ciência e Tecnologia do Maranhão",
-    "cargos": "IFMA - Instituto Federal de Educação, Ciência e Tecnologia do Maranhão MA 1 vaga até R$ 8.340,33 Professor substituto Superior 10/12/2026",
-    "niveis": [
-      "E"
-    ],
-    "vagas": 1,
-    "vagas_descricao": "1 vaga",
-    "remuneracao_inicial": "R$ 8.340,33",
-    "status": "Inscrições Abertas",
-    "banca": "Comissão Organizadora / Banca Oficial",
-    "prazo_inscricao": "Consulte o cronograma no edital",
-    "taxa_inscricao": "Conforme o edital oficial",
-    "link_edital": "https://www.pciconcursos.com.br/noticias/ifma-ma-abre-processo-seletivo-para-professor-substituto-com-salarios-de-ate-8340",
-    "link_banca": "https://www.pciconcursos.com.br/noticias/ifma-ma-abre-processo-seletivo-para-professor-substituto-com-salarios-de-ate-8340",
-    "fonte_coleta": "PCI Concursos Nacional / IFES",
-    "data_coleta": "2026-12-11 02:20:22"
+    "data_coleta": "2026-12-12 01:21:20"
   },
   {
     "id": "ufma-universidade-federal-do-maranh-o-ma",
@@ -673,7 +604,7 @@
     "regiao": "Nordeste",
     "uf": "MA",
     "titulo": "Processo Seletivo / Concurso UFMA - Universidade Federal do Maranhão",
-    "cargos": "UFMA - Universidade Federal do Maranhão MA 40 vagas até R$ 13.753,96 Professor Superior 11/12/2026 a 06/01/2027",
+    "cargos": "UFMA - Universidade Federal do Maranhão MA 40 vagas até R$ 13.753,96 Professor Superior 06/01/2027",
     "niveis": [
       "E"
     ],
@@ -687,7 +618,7 @@
     "link_edital": "https://www.pciconcursos.com.br/noticias/ufma-ma-abre-concurso-publico-com-40-vagas-para-professores-do-magisterio-superior-na-classe-a",
     "link_banca": "https://www.pciconcursos.com.br/noticias/ufma-ma-abre-concurso-publico-com-40-vagas-para-professores-do-magisterio-superior-na-classe-a",
     "fonte_coleta": "PCI Concursos Nacional / IFES",
-    "data_coleta": "2026-12-11 02:20:22"
+    "data_coleta": "2026-12-12 01:21:20"
   },
   {
     "id": "ufdpar-universidade-federal-do-delta-do-parna-ba-pi",
@@ -710,7 +641,7 @@
     "link_edital": "https://www.pciconcursos.com.br/noticias/ufdpar-pi-abre-concurso-para-professor-com-salario-de-14-9-mil",
     "link_banca": "https://www.pciconcursos.com.br/noticias/ufdpar-pi-abre-concurso-para-professor-com-salario-de-14-9-mil",
     "fonte_coleta": "PCI Concursos Nacional / IFES",
-    "data_coleta": "2026-12-11 02:20:22"
+    "data_coleta": "2026-12-12 01:21:20"
   },
   {
     "id": "ufpi-universidade-federal-do-piau-pi",
@@ -733,7 +664,7 @@
     "link_edital": "https://www.pciconcursos.com.br/noticias/ufpi-pi-abre-vaga-para-docente-com-salarios-de-ate-8058-no-campus-de-bom-jesus",
     "link_banca": "https://www.pciconcursos.com.br/noticias/ufpi-pi-abre-vaga-para-docente-com-salarios-de-ate-8058-no-campus-de-bom-jesus",
     "fonte_coleta": "PCI Concursos Nacional / IFES",
-    "data_coleta": "2026-12-11 02:20:22"
+    "data_coleta": "2026-12-12 01:21:20"
   },
   {
     "id": "ufpi-universidade-federal-do-piau-pi",
@@ -756,7 +687,7 @@
     "link_edital": "https://www.pciconcursos.com.br/noticias/ufpi-pi-abre-processo-seletivo-para-professor-substituto-de-patologia",
     "link_banca": "https://www.pciconcursos.com.br/noticias/ufpi-pi-abre-processo-seletivo-para-professor-substituto-de-patologia",
     "fonte_coleta": "PCI Concursos Nacional / IFES",
-    "data_coleta": "2026-12-11 02:20:22"
+    "data_coleta": "2026-12-12 01:21:20"
   },
   {
     "id": "ifrn-instituto-federal-de-educa-o-ci-ncia-e-tecnologia-do-rio-grande-do-norte-rn",
@@ -779,7 +710,30 @@
     "link_edital": "https://www.pciconcursos.com.br/noticias/ifrn-rn-abre-selecao-para-professor-substituto-com-salarios-de-ate-8340",
     "link_banca": "https://www.pciconcursos.com.br/noticias/ifrn-rn-abre-selecao-para-professor-substituto-com-salarios-de-ate-8340",
     "fonte_coleta": "PCI Concursos Nacional / IFES",
-    "data_coleta": "2026-12-11 02:20:22"
+    "data_coleta": "2026-12-12 01:21:20"
+  },
+  {
+    "id": "ifrn-instituto-federal-de-educa-o-ci-ncia-e-tecnologia-do-rio-grande-do-norte-rn",
+    "instituicao": "IFRN - Instituto Federal de Educação, Ciência e Tecnologia do Rio Grande do Norte",
+    "sigla": "IFRN",
+    "regiao": "Nordeste",
+    "uf": "RN",
+    "titulo": "Processo Seletivo / Concurso IFRN - Instituto Federal de Educação, Ciência e Tecnologia do Rio Grande do Norte",
+    "cargos": "IFRN - Instituto Federal de Educação, Ciência e Tecnologia do Rio Grande do Norte RN 12 vagas até R$ 400,00 Docente bolsista, Docentes voluntários Superior 14/12/2026 a 20/01/2027",
+    "niveis": [
+      "E"
+    ],
+    "vagas": 12,
+    "vagas_descricao": "12 vagas",
+    "remuneracao_inicial": "R$ 400,00",
+    "status": "Inscrições Abertas",
+    "banca": "Comissão Organizadora / Banca Oficial",
+    "prazo_inscricao": "Consulte o cronograma no edital",
+    "taxa_inscricao": "Conforme o edital oficial",
+    "link_edital": "https://www.pciconcursos.com.br/noticias/ifrn-rn-abre-processo-seletivo-com-10-vagas-para-docentes-bolsistas-em-projeto-espacial",
+    "link_banca": "https://www.pciconcursos.com.br/noticias/ifrn-rn-abre-processo-seletivo-com-10-vagas-para-docentes-bolsistas-em-projeto-espacial",
+    "fonte_coleta": "PCI Concursos Nacional / IFES",
+    "data_coleta": "2026-12-12 01:21:20"
   },
   {
     "id": "ufrn-universidade-federal-do-rio-grande-do-norte-rn",
@@ -788,7 +742,7 @@
     "regiao": "Nordeste",
     "uf": "RN",
     "titulo": "Processo Seletivo / Concurso UFRN - Universidade Federal do Rio Grande do Norte",
-    "cargos": "UFRN - Universidade Federal do Rio Grande do Norte RN 36 vagas até R$ 9.532,33 professor substituto Superior 11 a 23/12/2026",
+    "cargos": "UFRN - Universidade Federal do Rio Grande do Norte RN 36 vagas até R$ 9.532,33 professor substituto Superior 23/12/2026",
     "niveis": [
       "E"
     ],
@@ -802,7 +756,7 @@
     "link_edital": "https://www.pciconcursos.com.br/noticias/ufrn-rn-abre-processo-seletivo-para-docente-com-36-vagas-e-reserva",
     "link_banca": "https://www.pciconcursos.com.br/noticias/ufrn-rn-abre-processo-seletivo-para-docente-com-36-vagas-e-reserva",
     "fonte_coleta": "PCI Concursos Nacional / IFES",
-    "data_coleta": "2026-12-11 02:20:22"
+    "data_coleta": "2026-12-12 01:21:20"
   },
   {
     "id": "ufs-funda-o-universidade-federal-de-sergipe-se",
@@ -825,7 +779,7 @@
     "link_edital": "https://www.pciconcursos.com.br/noticias/ufs-se-abre-concurso-para-professor-titular-livre",
     "link_banca": "https://www.pciconcursos.com.br/noticias/ufs-se-abre-concurso-para-professor-titular-livre",
     "fonte_coleta": "PCI Concursos Nacional / IFES",
-    "data_coleta": "2026-12-11 02:20:22"
+    "data_coleta": "2026-12-12 01:21:20"
   },
   {
     "id": "ufs-universidade-federal-de-sergipe-se",
@@ -848,7 +802,7 @@
     "link_edital": "https://www.pciconcursos.com.br/noticias/ufs-se-abre-processo-seletivo-para-14-vagas-de-professor-substituto-em-cinco-campi",
     "link_banca": "https://www.pciconcursos.com.br/noticias/ufs-se-abre-processo-seletivo-para-14-vagas-de-professor-substituto-em-cinco-campi",
     "fonte_coleta": "PCI Concursos Nacional / IFES",
-    "data_coleta": "2026-12-11 02:20:22"
+    "data_coleta": "2026-12-12 01:21:20"
   },
   {
     "id": "ifpr-instituto-federal-de-educa-o-ci-ncia-e-tecnologia-do-paran-pr",
@@ -871,7 +825,7 @@
     "link_edital": "https://www.pciconcursos.com.br/noticias/ifpr-pr-abre-processo-seletivo-para-professor-substituto-de-historia",
     "link_banca": "https://www.pciconcursos.com.br/noticias/ifpr-pr-abre-processo-seletivo-para-professor-substituto-de-historia",
     "fonte_coleta": "PCI Concursos Nacional / IFES",
-    "data_coleta": "2026-12-11 02:20:22"
+    "data_coleta": "2026-12-12 01:21:20"
   },
   {
     "id": "ifpr-instituto-federal-de-educa-o-ci-ncia-e-tecnologia-do-paran-pr",
@@ -894,7 +848,53 @@
     "link_edital": "https://www.pciconcursos.com.br/noticias/ifpr-pr-abre-processo-seletivo-para-professor-substituto-de-engenharia-de-pesca-e-areas-afins",
     "link_banca": "https://www.pciconcursos.com.br/noticias/ifpr-pr-abre-processo-seletivo-para-professor-substituto-de-engenharia-de-pesca-e-areas-afins",
     "fonte_coleta": "PCI Concursos Nacional / IFES",
-    "data_coleta": "2026-12-11 02:20:22"
+    "data_coleta": "2026-12-12 01:21:20"
+  },
+  {
+    "id": "ifpr-instituto-federal-de-educa-o-ci-ncia-e-tecnologia-do-paran-pr",
+    "instituicao": "IFPR - Instituto Federal de Educação, Ciência e Tecnologia do Paraná",
+    "sigla": "IFPR",
+    "regiao": "Sul",
+    "uf": "PR",
+    "titulo": "Processo Seletivo / Concurso IFPR - Instituto Federal de Educação, Ciência e Tecnologia do Paraná",
+    "cargos": "IFPR - Instituto Federal de Educação, Ciência e Tecnologia do Paraná PR Vagas até R$ 8.340,33 Professor substituto Superior 04 a 25/01/2027",
+    "niveis": [
+      "E"
+    ],
+    "vagas": 1,
+    "vagas_descricao": "1 vaga",
+    "remuneracao_inicial": "R$ 8.340,33",
+    "status": "Inscrições Abertas",
+    "banca": "Comissão Organizadora / Banca Oficial",
+    "prazo_inscricao": "Consulte o cronograma no edital",
+    "taxa_inscricao": "Conforme o edital oficial",
+    "link_edital": "https://www.pciconcursos.com.br/noticias/ifpr-pr-selecao-aberta-para-professor-substituto-com-salario-de-ate-8340",
+    "link_banca": "https://www.pciconcursos.com.br/noticias/ifpr-pr-selecao-aberta-para-professor-substituto-com-salario-de-ate-8340",
+    "fonte_coleta": "PCI Concursos Nacional / IFES",
+    "data_coleta": "2026-12-12 01:21:20"
+  },
+  {
+    "id": "ifpr-instituto-federal-de-educa-o-ci-ncia-e-tecnologia-do-paran-pr",
+    "instituicao": "IFPR - Instituto Federal de Educação, Ciência e Tecnologia do Paraná",
+    "sigla": "IFPR",
+    "regiao": "Sul",
+    "uf": "PR",
+    "titulo": "Processo Seletivo / Concurso IFPR - Instituto Federal de Educação, Ciência e Tecnologia do Paraná",
+    "cargos": "IFPR - Instituto Federal de Educação, Ciência e Tecnologia do Paraná PR Vagas até R$ 8.340,33 Professor substituto Superior 04 a 25/01/2027",
+    "niveis": [
+      "E"
+    ],
+    "vagas": 1,
+    "vagas_descricao": "1 vaga",
+    "remuneracao_inicial": "R$ 8.340,33",
+    "status": "Inscrições Abertas",
+    "banca": "Comissão Organizadora / Banca Oficial",
+    "prazo_inscricao": "Consulte o cronograma no edital",
+    "taxa_inscricao": "Conforme o edital oficial",
+    "link_edital": "https://www.pciconcursos.com.br/noticias/ifpr-pr-abre-processo-seletivo-para-professor-substituto-de-enfermagem-em-palmas",
+    "link_banca": "https://www.pciconcursos.com.br/noticias/ifpr-pr-abre-processo-seletivo-para-professor-substituto-de-enfermagem-em-palmas",
+    "fonte_coleta": "PCI Concursos Nacional / IFES",
+    "data_coleta": "2026-12-12 01:21:20"
   },
   {
     "id": "ifpr-instituto-federal-do-paran-pr",
@@ -917,7 +917,7 @@
     "link_edital": "https://www.pciconcursos.com.br/noticias/ifpr-pr-abre-selecao-para-professor-visitante-em-barracao",
     "link_banca": "https://www.pciconcursos.com.br/noticias/ifpr-pr-abre-selecao-para-professor-visitante-em-barracao",
     "fonte_coleta": "PCI Concursos Nacional / IFES",
-    "data_coleta": "2026-12-11 02:20:22"
+    "data_coleta": "2026-12-12 01:21:20"
   },
   {
     "id": "furg-universidade-federal-do-rio-grande-rs",
@@ -940,7 +940,7 @@
     "link_edital": "https://www.pciconcursos.com.br/noticias/furg-rs-abre-concurso-com-5-vagas-para-cargos-tecnico-administrativos-em-educacao",
     "link_banca": "https://www.pciconcursos.com.br/noticias/furg-rs-abre-concurso-com-5-vagas-para-cargos-tecnico-administrativos-em-educacao",
     "fonte_coleta": "PCI Concursos Nacional / IFES",
-    "data_coleta": "2026-12-11 02:20:22"
+    "data_coleta": "2026-12-12 01:21:20"
   },
   {
     "id": "furg-universidade-federal-do-rio-grande-rs",
@@ -949,21 +949,21 @@
     "regiao": "Sul",
     "uf": "RS",
     "titulo": "Processo Seletivo / Concurso FURG - Universidade Federal do Rio Grande",
-    "cargos": "FURG - Universidade Federal do Rio Grande RS 5 vagas até R$ 5.215,39 Vários Cargos Técnico / Superior 14/12/2026 a 04/01/2027",
+    "cargos": "FURG - Universidade Federal do Rio Grande RS 1 vaga até R$ 27.518,81 Professor visitante Superior 14/12/2026 a 15/01/2027",
     "niveis": [
       "E"
     ],
-    "vagas": 5,
-    "vagas_descricao": "5 vagas",
-    "remuneracao_inicial": "R$ 5.215,39",
+    "vagas": 1,
+    "vagas_descricao": "1 vaga",
+    "remuneracao_inicial": "R$ 27.518,81",
     "status": "Inscrições Abertas",
     "banca": "Comissão Organizadora / Banca Oficial",
     "prazo_inscricao": "Consulte o cronograma no edital",
     "taxa_inscricao": "Conforme o edital oficial",
-    "link_edital": "https://www.pciconcursos.com.br/noticias/furg-rs-abre-concurso-publico-para-cargos-de-niveis-tecnico-e-superior-em-rio-grande",
-    "link_banca": "https://www.pciconcursos.com.br/noticias/furg-rs-abre-concurso-publico-para-cargos-de-niveis-tecnico-e-superior-em-rio-grande",
+    "link_edital": "https://www.pciconcursos.com.br/noticias/furg-rs-abre-processo-seletivo-para-professor-visitante-com-salario-de-ate-27518",
+    "link_banca": "https://www.pciconcursos.com.br/noticias/furg-rs-abre-processo-seletivo-para-professor-visitante-com-salario-de-ate-27518",
     "fonte_coleta": "PCI Concursos Nacional / IFES",
-    "data_coleta": "2026-12-11 02:20:22"
+    "data_coleta": "2026-12-12 01:21:20"
   },
   {
     "id": "iffar-instituto-federal-de-educa-o-ci-ncia-e-tecnologia-farroupilha-rs",
@@ -986,7 +986,7 @@
     "link_edital": "https://www.pciconcursos.com.br/noticias/iffar-rs-abre-concurso-publico-para-cargos-de-niveis-medio-e-superior",
     "link_banca": "https://www.pciconcursos.com.br/noticias/iffar-rs-abre-concurso-publico-para-cargos-de-niveis-medio-e-superior",
     "fonte_coleta": "PCI Concursos Nacional / IFES",
-    "data_coleta": "2026-12-11 02:20:22"
+    "data_coleta": "2026-12-12 01:21:20"
   },
   {
     "id": "ifrs-instituto-federal-de-educa-o-ci-ncia-e-tecnologia-do-rio-grande-do-sul-rs",
@@ -1009,7 +1009,7 @@
     "link_edital": "https://www.pciconcursos.com.br/noticias/ifrs-rs-abre-processo-seletivo-para-professor-substituto-de-informatica",
     "link_banca": "https://www.pciconcursos.com.br/noticias/ifrs-rs-abre-processo-seletivo-para-professor-substituto-de-informatica",
     "fonte_coleta": "PCI Concursos Nacional / IFES",
-    "data_coleta": "2026-12-11 02:20:22"
+    "data_coleta": "2026-12-12 01:21:20"
   },
   {
     "id": "ifsul-instituto-federal-de-educa-o-ci-ncia-e-tecnologia-sul-rio-grandense-rs",
@@ -1032,7 +1032,7 @@
     "link_edital": "https://www.pciconcursos.com.br/noticias/ifsul-rs-abre-vaga-para-professor-substituto-no-campus-pelotas-visconde-da-graca",
     "link_banca": "https://www.pciconcursos.com.br/noticias/ifsul-rs-abre-vaga-para-professor-substituto-no-campus-pelotas-visconde-da-graca",
     "fonte_coleta": "PCI Concursos Nacional / IFES",
-    "data_coleta": "2026-12-11 02:20:22"
+    "data_coleta": "2026-12-12 01:21:20"
   },
   {
     "id": "ifsul-instituto-federal-de-educa-o-ci-ncia-e-tecnologia-sul-rio-grandense-rs",
@@ -1041,7 +1041,7 @@
     "regiao": "Sul",
     "uf": "RS",
     "titulo": "Processo Seletivo / Concurso IFSul - Instituto Federal de Educação, Ciência e Tecnologia Sul-rio-grandense",
-    "cargos": "IFSul - Instituto Federal de Educação, Ciência e Tecnologia Sul-rio-grandense RS 1 vaga até R$ 8.340,33 Professor substituto Superior 11 a 16/12/2026",
+    "cargos": "IFSul - Instituto Federal de Educação, Ciência e Tecnologia Sul-rio-grandense RS 1 vaga até R$ 8.340,33 Professor substituto Superior 16/12/2026",
     "niveis": [
       "E"
     ],
@@ -1055,7 +1055,7 @@
     "link_edital": "https://www.pciconcursos.com.br/noticias/ifsul-rs-abre-processo-seletivo-para-professor-substituto-de-letras-e-ingles",
     "link_banca": "https://www.pciconcursos.com.br/noticias/ifsul-rs-abre-processo-seletivo-para-professor-substituto-de-letras-e-ingles",
     "fonte_coleta": "PCI Concursos Nacional / IFES",
-    "data_coleta": "2026-12-11 02:20:22"
+    "data_coleta": "2026-12-12 01:21:20"
   },
   {
     "id": "unipampa-universidade-federal-do-pampa-rs",
@@ -1078,7 +1078,7 @@
     "link_edital": "https://www.pciconcursos.com.br/noticias/unipampa-rs-abre-selecao-para-professor-substituto-em-santana-do-livramento",
     "link_banca": "https://www.pciconcursos.com.br/noticias/unipampa-rs-abre-selecao-para-professor-substituto-em-santana-do-livramento",
     "fonte_coleta": "PCI Concursos Nacional / IFES",
-    "data_coleta": "2026-12-11 02:20:22"
+    "data_coleta": "2026-12-12 01:21:20"
   },
   {
     "id": "ifc-instituto-federal-catarinense-sc",
@@ -1101,7 +1101,7 @@
     "link_edital": "https://www.pciconcursos.com.br/noticias/ifc-sc-abre-processo-seletivo-para-professor-substituto-em-sao-bento-do-sul",
     "link_banca": "https://www.pciconcursos.com.br/noticias/ifc-sc-abre-processo-seletivo-para-professor-substituto-em-sao-bento-do-sul",
     "fonte_coleta": "PCI Concursos Nacional / IFES",
-    "data_coleta": "2026-12-11 02:20:22"
+    "data_coleta": "2026-12-12 01:21:20"
   },
   {
     "id": "ifc-instituto-federal-catarinense-sc",
@@ -1124,7 +1124,7 @@
     "link_edital": "https://www.pciconcursos.com.br/noticias/ifc-sc-abre-processo-seletivo-para-professor-substituto-de-portugues-e-ingles-no-campus-videira",
     "link_banca": "https://www.pciconcursos.com.br/noticias/ifc-sc-abre-processo-seletivo-para-professor-substituto-de-portugues-e-ingles-no-campus-videira",
     "fonte_coleta": "PCI Concursos Nacional / IFES",
-    "data_coleta": "2026-12-11 02:20:22"
+    "data_coleta": "2026-12-12 01:21:20"
   },
   {
     "id": "ifc-instituto-federal-catarinense-sc",
@@ -1147,7 +1147,7 @@
     "link_edital": "https://www.pciconcursos.com.br/noticias/ifc-sc-abre-processo-seletivo-para-professor-substituto-de-ingles-em-luzerna",
     "link_banca": "https://www.pciconcursos.com.br/noticias/ifc-sc-abre-processo-seletivo-para-professor-substituto-de-ingles-em-luzerna",
     "fonte_coleta": "PCI Concursos Nacional / IFES",
-    "data_coleta": "2026-12-11 02:20:22"
+    "data_coleta": "2026-12-12 01:21:20"
   },
   {
     "id": "ifc-instituto-federal-catarinense-sc",
@@ -1170,7 +1170,7 @@
     "link_edital": "https://www.pciconcursos.com.br/noticias/ifc-sc-abre-processo-seletivo-para-professor-substituto-com-salario-de-ate-5037",
     "link_banca": "https://www.pciconcursos.com.br/noticias/ifc-sc-abre-processo-seletivo-para-professor-substituto-com-salario-de-ate-5037",
     "fonte_coleta": "PCI Concursos Nacional / IFES",
-    "data_coleta": "2026-12-11 02:20:22"
+    "data_coleta": "2026-12-12 01:21:20"
   },
   {
     "id": "ifc-instituto-federal-catarinense-sc",
@@ -1193,7 +1193,7 @@
     "link_edital": "https://www.pciconcursos.com.br/noticias/ifc-sc-abre-processo-seletivo-para-professor-substituto-de-medicina-veterinaria-em-araquari",
     "link_banca": "https://www.pciconcursos.com.br/noticias/ifc-sc-abre-processo-seletivo-para-professor-substituto-de-medicina-veterinaria-em-araquari",
     "fonte_coleta": "PCI Concursos Nacional / IFES",
-    "data_coleta": "2026-12-11 02:20:22"
+    "data_coleta": "2026-12-12 01:21:20"
   },
   {
     "id": "ifc-instituto-federal-catarinense-sc",
@@ -1216,7 +1216,7 @@
     "link_edital": "https://www.pciconcursos.com.br/noticias/ifc-sc-abre-selecao-para-professor-substituto-em-fraiburgo-com-salarios-de-ate-8340",
     "link_banca": "https://www.pciconcursos.com.br/noticias/ifc-sc-abre-selecao-para-professor-substituto-em-fraiburgo-com-salarios-de-ate-8340",
     "fonte_coleta": "PCI Concursos Nacional / IFES",
-    "data_coleta": "2026-12-11 02:20:22"
+    "data_coleta": "2026-12-12 01:21:20"
   },
   {
     "id": "ifc-instituto-federal-de-educa-o-ci-ncia-e-tecnologia-catarinense-sc",
@@ -1239,7 +1239,7 @@
     "link_edital": "https://www.pciconcursos.com.br/noticias/ifc-sc-abre-processos-seletivos-para-professores-em-concordia-e-araquari",
     "link_banca": "https://www.pciconcursos.com.br/noticias/ifc-sc-abre-processos-seletivos-para-professores-em-concordia-e-araquari",
     "fonte_coleta": "PCI Concursos Nacional / IFES",
-    "data_coleta": "2026-12-11 02:20:22"
+    "data_coleta": "2026-12-12 01:21:20"
   },
   {
     "id": "unifap-universidade-federal-do-amap-ap",
@@ -1262,7 +1262,76 @@
     "link_edital": "https://www.pciconcursos.com.br/noticias/unifap-ap-abre-concurso-publico-para-professor-do-magisterio-superior-com-11-vagas-para-doutores",
     "link_banca": "https://www.pciconcursos.com.br/noticias/unifap-ap-abre-concurso-publico-para-professor-do-magisterio-superior-com-11-vagas-para-doutores",
     "fonte_coleta": "PCI Concursos Nacional / IFES",
-    "data_coleta": "2026-12-11 02:20:23"
+    "data_coleta": "2026-12-12 01:21:20"
+  },
+  {
+    "id": "unifap-universidade-federal-do-amap-ap",
+    "instituicao": "UNIFAP - Universidade Federal do Amapá",
+    "sigla": "UNIFAP",
+    "regiao": "Norte",
+    "uf": "AP",
+    "titulo": "Processo Seletivo / Concurso UNIFAP - Universidade Federal do Amapá",
+    "cargos": "UNIFAP - Universidade Federal do Amapá AP 25 vagas até R$ 1.850,00 Professor Formador I ou II, Formador Convidado Superior 16 a 21/12/2026",
+    "niveis": [
+      "E"
+    ],
+    "vagas": 25,
+    "vagas_descricao": "25 vagas",
+    "remuneracao_inicial": "R$ 1.850,00",
+    "status": "Inscrições Abertas",
+    "banca": "Comissão Organizadora / Banca Oficial",
+    "prazo_inscricao": "Consulte o cronograma no edital",
+    "taxa_inscricao": "Conforme o edital oficial",
+    "link_edital": "https://www.pciconcursos.com.br/noticias/unifap-ap-abre-selecao-com-25-vagas-para-professores-bolsistas-no-curso-de-licenciatura-indigena",
+    "link_banca": "https://www.pciconcursos.com.br/noticias/unifap-ap-abre-selecao-com-25-vagas-para-professores-bolsistas-no-curso-de-licenciatura-indigena",
+    "fonte_coleta": "PCI Concursos Nacional / IFES",
+    "data_coleta": "2026-12-12 01:21:20"
+  },
+  {
+    "id": "unifap-universidade-federal-do-amap-ap",
+    "instituicao": "UNIFAP - Universidade Federal do Amapá",
+    "sigla": "UNIFAP",
+    "regiao": "Norte",
+    "uf": "AP",
+    "titulo": "Processo Seletivo / Concurso UNIFAP - Universidade Federal do Amapá",
+    "cargos": "UNIFAP - Universidade Federal do Amapá AP 7 vagas até R$ 8.340,33 Professor substituto Superior 21/12/2026 a 04/01/2027",
+    "niveis": [
+      "E"
+    ],
+    "vagas": 7,
+    "vagas_descricao": "7 vagas",
+    "remuneracao_inicial": "R$ 8.340,33",
+    "status": "Inscrições Abertas",
+    "banca": "Comissão Organizadora / Banca Oficial",
+    "prazo_inscricao": "Consulte o cronograma no edital",
+    "taxa_inscricao": "Conforme o edital oficial",
+    "link_edital": "https://www.pciconcursos.com.br/noticias/unifap-ap-abre-processo-seletivo-para-7-vagas-de-professor-substituto-em-diversas-areas-do-conhecimento",
+    "link_banca": "https://www.pciconcursos.com.br/noticias/unifap-ap-abre-processo-seletivo-para-7-vagas-de-professor-substituto-em-diversas-areas-do-conhecimento",
+    "fonte_coleta": "PCI Concursos Nacional / IFES",
+    "data_coleta": "2026-12-12 01:21:20"
+  },
+  {
+    "id": "ifpa-instituto-federal-de-educa-o-ci-ncia-e-tecnologia-do-par-pa",
+    "instituicao": "IFPA - Instituto Federal de Educação, Ciência e Tecnologia do Pará",
+    "sigla": "IFPA",
+    "regiao": "Norte",
+    "uf": "PA",
+    "titulo": "Processo Seletivo / Concurso IFPA - Instituto Federal de Educação, Ciência e Tecnologia do Pará",
+    "cargos": "IFPA - Instituto Federal de Educação, Ciência e Tecnologia do Pará PA 4 vagas até R$ 7.740,96 Professor substituto Superior 17/12/2026 a 18/01/2027",
+    "niveis": [
+      "E"
+    ],
+    "vagas": 4,
+    "vagas_descricao": "4 vagas",
+    "remuneracao_inicial": "R$ 7.740,96",
+    "status": "Inscrições Abertas",
+    "banca": "Comissão Organizadora / Banca Oficial",
+    "prazo_inscricao": "Consulte o cronograma no edital",
+    "taxa_inscricao": "Conforme o edital oficial",
+    "link_edital": "https://www.pciconcursos.com.br/noticias/ifpa-pa-abre-selecao-para-professor-substituto-com-remuneracao-de-ate-7740-em-santarem",
+    "link_banca": "https://www.pciconcursos.com.br/noticias/ifpa-pa-abre-selecao-para-professor-substituto-com-remuneracao-de-ate-7740-em-santarem",
+    "fonte_coleta": "PCI Concursos Nacional / IFES",
+    "data_coleta": "2026-12-12 01:21:20"
   },
   {
     "id": "ufopa-universidade-federal-do-oeste-do-par-pa",
@@ -1285,7 +1354,7 @@
     "link_edital": "https://www.pciconcursos.com.br/noticias/ufopa-pa-abre-concurso-publico-com-47-vagas-para-professores-de-magisterio-superior",
     "link_banca": "https://www.pciconcursos.com.br/noticias/ufopa-pa-abre-concurso-publico-com-47-vagas-para-professores-de-magisterio-superior",
     "fonte_coleta": "PCI Concursos Nacional / IFES",
-    "data_coleta": "2026-12-11 02:20:23"
+    "data_coleta": "2026-12-12 01:21:20"
   },
   {
     "id": "ufra-universidade-federal-rural-da-amaz-nia-pa",
@@ -1308,7 +1377,7 @@
     "link_edital": "https://www.pciconcursos.com.br/noticias/ufra-pa-abre-concurso-publico-para-professores-do-magisterio-superior",
     "link_banca": "https://www.pciconcursos.com.br/noticias/ufra-pa-abre-concurso-publico-para-professores-do-magisterio-superior",
     "fonte_coleta": "PCI Concursos Nacional / IFES",
-    "data_coleta": "2026-12-11 02:20:23"
+    "data_coleta": "2026-12-12 01:21:20"
   },
   {
     "id": "unifesspa-universidade-federal-do-sul-e-sudeste-do-par-pa",
@@ -1331,30 +1400,7 @@
     "link_edital": "https://www.pciconcursos.com.br/noticias/unifesspa-pa-abre-selecao-com-20-vagas-para-professor-substituto-e-salarios-de-ate-8340",
     "link_banca": "https://www.pciconcursos.com.br/noticias/unifesspa-pa-abre-selecao-com-20-vagas-para-professor-substituto-e-salarios-de-ate-8340",
     "fonte_coleta": "PCI Concursos Nacional / IFES",
-    "data_coleta": "2026-12-11 02:20:23"
-  },
-  {
-    "id": "unir-funda-o-universidade-federal-de-rond-nia-ro",
-    "instituicao": "UNIR - Fundação Universidade Federal de Rondônia",
-    "sigla": "UNIR",
-    "regiao": "Norte",
-    "uf": "RO",
-    "titulo": "Processo Seletivo / Concurso UNIR - Fundação Universidade Federal de Rondônia",
-    "cargos": "UNIR - Fundação Universidade Federal de Rondônia RO 5 vagas até R$ 5.633,78 Professor substituto Superior 10/12/2026",
-    "niveis": [
-      "E"
-    ],
-    "vagas": 5,
-    "vagas_descricao": "5 vagas",
-    "remuneracao_inicial": "R$ 5.633,78",
-    "status": "Inscrições Abertas",
-    "banca": "Comissão Organizadora / Banca Oficial",
-    "prazo_inscricao": "Consulte o cronograma no edital",
-    "taxa_inscricao": "Conforme o edital oficial",
-    "link_edital": "https://www.pciconcursos.com.br/noticias/unir-ro-abre-processo-seletivo-com-5-vagas-para-professor-substituto-em-porto-velho",
-    "link_banca": "https://www.pciconcursos.com.br/noticias/unir-ro-abre-processo-seletivo-com-5-vagas-para-professor-substituto-em-porto-velho",
-    "fonte_coleta": "PCI Concursos Nacional / IFES",
-    "data_coleta": "2026-12-11 02:20:23"
+    "data_coleta": "2026-12-12 01:21:20"
   },
   {
     "id": "unir-funda-o-universidade-federal-de-rond-nia-ro",
@@ -1377,6 +1423,6 @@
     "link_edital": "https://www.pciconcursos.com.br/noticias/unir-ro-abre-processo-seletivo-para-professor-substituto-de-administracao-em-cacoal",
     "link_banca": "https://www.pciconcursos.com.br/noticias/unir-ro-abre-processo-seletivo-para-professor-substituto-de-administracao-em-cacoal",
     "fonte_coleta": "PCI Concursos Nacional / IFES",
-    "data_coleta": "2026-12-11 02:20:23"
+    "data_coleta": "2026-12-12 01:21:20"
   }
 ]
