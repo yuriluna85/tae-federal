@@ -18,15 +18,6 @@
     "badge_class": "badge-info"
   },
   {
-    "title": "NOTA INFORMATIVA AOS SERVIDORES TÉCNICO-ADMINISTRATIVOS APOSENTADOS DA UFJF - UFJF",
-    "source": "Universidade Federal de Juiz de Fora",
-    "pubDate": "2026-12-03 23:13",
-    "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNQVhlckRkLXVMVktKdF9ta0Y3aXh4TXJ4QTZDaVpJTWtIaGhaNzB6UGs3QV9aNlpONlJ0NGZtOEJzSlpFNy1udlBSbHM2aW5ORGdZWTFiM3dJbjk3aUlCTlRCamF4X3BISElpTDNOclJYc2ZkY2tpR1l5Nk96TkVHdERiOS10QkxUTk44MnVvWkxBUDh5S0l3Y1IycEo3NGxJVUFBWkNYcFhIMWtqXzRCSk1FTVZsUQ?oc=5",
-    "description": "NOTA INFORMATIVA AOS SERVIDORES TÉCNICO-ADMINISTRATIVOS APOSENTADOS DA UFJF - UFJF",
-    "category": "Notícia",
-    "badge_class": "badge-success"
-  },
-  {
     "title": "RSC: MGI nega extensão do benefício a servidores lotados fora das instituições de ensino",
     "source": "Condsef",
     "pubDate": "2026-11-18 08:00",
@@ -68,6 +59,15 @@
     "pubDate": "2026-10-09 07:00",
     "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOTXh3Nm1yT0Y2akttQlZYV1kzM3hDbHViT3VGT3FiZUhMQThrZlY2M2t3OWd6RlFCZlFlb1VpdENzeUxGM1AxeFE2NEZnakpoMHZobHJsQVRnSVNMaF9QVTBhWG5lUmdac2k1blJ5bWE0Y3VkV2VOcGo2VXBQelN4TU1RNEtUVGpZTUYzTUlNWFB3Zmp1MENrM0hNa1BWbERFQXkxbF9FdFBKaG42?oc=5",
     "description": "Aposentados e Pensionistas têm direito ao RSC/PCCTAE. Leia o informe jurídico",
+    "category": "RSC",
+    "badge_class": "badge-alert"
+  },
+  {
+    "title": "Vídeos – RSC PCCTAE",
+    "source": "UFMG",
+    "pubDate": "2026-10-03 03:54",
+    "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE5CZDFqSHNnVnVkd2QwZF85WmdMR1RScFhGeEtDd0dqLVZ6ZWlIVUwxTE5od1ZUeTN0czk4YkxvVWFYX082TFVFRzJCeDJ2Z05xdDFSS3lHZw?oc=5",
+    "description": "Vídeos – RSC PCCTAE",
     "category": "RSC",
     "badge_class": "badge-alert"
   },
