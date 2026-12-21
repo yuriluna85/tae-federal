@@ -27,15 +27,6 @@
     "badge_class": "badge-alert"
   },
   {
-    "title": "FURG abre inscrições para eleição suplementar de três membros da CIS/PCCTAE - Universidade Federal do Rio Grande",
-    "source": "FURG",
-    "pubDate": "2026-11-06 13:27",
-    "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQVTZ5VWtta0ZPRnJpekw0a25aYUxlbEV0RzhRMHhpNzFFYllIVlhBdlFVUmkxOFRseWE5UVJ1SURNVUNCOG5oV09OekZIQnJ4UHRuUUUzUW5zSFQ4WTRTRGhmd04xUjBDTnRvS3FwbDlLcER6alhqTVl6NFJEQ1Mxa0lycVdYclpFQjM3alNMWmdmRlVVZXgwalpIUFpSNTR5NXQ2TFJDeExJdWdQMnVYOU5vX2ZnZEFRNktzTFJaTGg4X0FDUG14MW5R?oc=5",
-    "description": "FURG abre inscrições para eleição suplementar de três membros da CIS/PCCTAE - Universidade Federal do Rio Grande",
-    "category": "Carreira",
-    "badge_class": "badge-info"
-  },
-  {
     "title": "Decreto que regulamenta cargos do PCCTAE é publicado — Ministério da Educação",
     "source": "Governo Federal",
     "pubDate": "2026-10-22 07:00",
@@ -81,12 +72,21 @@
     "badge_class": "badge-success"
   },
   {
-    "title": "Condsef/Fenadsef reforça pautas de servidores junto ao MGI",
-    "source": "Condsef",
-    "pubDate": "2026-09-21 07:00",
-    "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOZkZGdzgtU1V2YWEzc21KOHJZTnRDbzhVWVRRWHdNQmhfbmRpQ2NoYS1GeDZZZFJtTUE0M1BVeUVIYmdKNW9LMWlUWUEtMDFuLUZoQlYwSmw5aTNJakFvSFFvZm4xUVlZcFFXYkRDSHd5YTh3M0UyMTFKUjhiM0pSMXc2LWh2TWxKVmFLMXJOb1lwVnpBMmc?oc=5",
-    "description": "Condsef/Fenadsef reforça pautas de servidores junto ao MGI",
-    "category": "Notícia",
-    "badge_class": "badge-success"
+    "title": "Progep amplia implantação do RSC-PCCTAE e viabiliza 285 concessões na folha de setembro - Universidade Federal do Rio Grande",
+    "source": "FURG",
+    "pubDate": "2026-09-18 07:00",
+    "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxOTE1XZ1pEWmNMUFV4TWtiYWxtUEpxTWxZX0FZTE5UNEFxSGo0WlRsRmozZmpHR09zWEhSeHlUanFUbHVrUmFSZ29TRmlvTUhHRjAtUXlISWlZMnZwNExPa2JIZC1CS3h6d3I1LWNFVjVoMzhzY3g0RVRmYVdGVC1tREN1QXVsYlVHVUlNdURwRDR6Y25CemdBaUNobEtDZXdWV0VsdFRIV254allrbE5vbWVzek9wMV9ZLVlHMkxXUzZrZndwMW14cVJOY2hhajlQaU5QOGtR?oc=5",
+    "description": "Progep amplia implantação do RSC-PCCTAE e viabiliza 285 concessões na folha de setembro - Universidade Federal do Rio Grande",
+    "category": "RSC",
+    "badge_class": "badge-alert"
+  },
+  {
+    "title": "RSC-TAE na Prática: Prefeitura Universitária promove oficina de orientação para servidores",
+    "source": "Prefeitura da UFRJ",
+    "pubDate": "2026-09-14 07:00",
+    "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPcUNQOUZVUndqREE3OVpHTFdqVEtiT3lWNWhaQU16eGRmVGhPckY5cWFubkF4dGYySlRSU2NIbTRWS25YeWd4b0QycVY0VjJoQldwUkV2dnczbGxZdDZfbTA2WHV3STRHQk1QSHZKRHVXTC1weXBKbFNWaGp0R0pTSFVVY09wczY4TVB5SnluSm01QVdlcDI5amZrMmdjeWhjUmRDUXpVUFFBWlI2RUhjRmdjZ0dTMzl6Q3F2WE11bXFWczA?oc=5",
+    "description": "RSC-TAE na Prática: Prefeitura Universitária promove oficina de orientação para servidores",
+    "category": "RSC",
+    "badge_class": "badge-alert"
   }
 ]
