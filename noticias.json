@@ -45,15 +45,6 @@
     "badge_class": "badge-alert"
   },
   {
-    "title": "RSC-TAE IFMG.jpeg",
-    "source": "IFMG",
-    "pubDate": "2026-11-10 08:00",
-    "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxNWm5ya0FRazh4QVJFaGgydVBUMy1waHJ1ZGhOeDdDeUFaOTdQUU94WGtranU2UHVmMnppdTdvUXlBTEsteE5jQzdsX0ZpYU9xekhQNWVybW1Pd3FWQmd3NTBfSUFjNmp5TkQ5b0ttRl81ckl0Z3p2dzhZenRZSWhZZ3NvcUNHZ2xYX3hteGxab3h1YW95ZjBrTTItLTFzQkRYYjdkbDhuTGNreVVMa3AwZnViRTVUMG83bGMta3FINHY1UnhhLTlaRGpTWEp5bDFac0pLVkFCSDZDV3M3SkEw?oc=5",
-    "description": "RSC-TAE IFMG.jpeg",
-    "category": "RSC",
-    "badge_class": "badge-alert"
-  },
-  {
     "title": "Decreto que regulamenta cargos do PCCTAE é publicado — Ministério da Educação",
     "source": "Governo Federal",
     "pubDate": "2026-10-22 07:00",
@@ -88,5 +79,14 @@
     "description": "Comissão conclui análise de pedidos de RSC",
     "category": "RSC",
     "badge_class": "badge-alert"
+  },
+  {
+    "title": "Você conhece a história recente das conquistas do PCCTAE?",
+    "source": "SINTFUB",
+    "pubDate": "2026-09-22 20:39",
+    "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOUU9yLUpQUnlySER0YXd0enJBTFN4SFRiSlRjUkExcGZ0VGI0VGdJRTY3dV9pOWx3dWFXRjB6RXFsTWtCWlllRVRZSngzRlVPU1lselM0UUxQQ2FOaE9vT2FCUTFnRG8xbURpQlhVZHk0SGxSeXlYMl9YM2kyZVVZSXVoTXI2UmpSY3c1RU5kcXVFeV9XTlAwS1BjUHdvUDRJVFE?oc=5",
+    "description": "Você conhece a história recente das conquistas do PCCTAE?",
+    "category": "Notícia",
+    "badge_class": "badge-success"
   }
 ]
